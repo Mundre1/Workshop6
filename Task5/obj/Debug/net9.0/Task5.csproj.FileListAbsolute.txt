@@ -1,0 +1,14 @@
+/Users/ayush/Desktop/WORKSHOP/week6/Task5/bin/Debug/net9.0/Task5
+/Users/ayush/Desktop/WORKSHOP/week6/Task5/bin/Debug/net9.0/Task5.deps.json
+/Users/ayush/Desktop/WORKSHOP/week6/Task5/bin/Debug/net9.0/Task5.runtimeconfig.json
+/Users/ayush/Desktop/WORKSHOP/week6/Task5/bin/Debug/net9.0/Task5.dll
+/Users/ayush/Desktop/WORKSHOP/week6/Task5/bin/Debug/net9.0/Task5.pdb
+/Users/ayush/Desktop/WORKSHOP/week6/Task5/obj/Debug/net9.0/Task5.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ayush/Desktop/WORKSHOP/week6/Task5/obj/Debug/net9.0/Task5.AssemblyInfoInputs.cache
+/Users/ayush/Desktop/WORKSHOP/week6/Task5/obj/Debug/net9.0/Task5.AssemblyInfo.cs
+/Users/ayush/Desktop/WORKSHOP/week6/Task5/obj/Debug/net9.0/Task5.csproj.CoreCompileInputs.cache
+/Users/ayush/Desktop/WORKSHOP/week6/Task5/obj/Debug/net9.0/Task5.dll
+/Users/ayush/Desktop/WORKSHOP/week6/Task5/obj/Debug/net9.0/refint/Task5.dll
+/Users/ayush/Desktop/WORKSHOP/week6/Task5/obj/Debug/net9.0/Task5.pdb
+/Users/ayush/Desktop/WORKSHOP/week6/Task5/obj/Debug/net9.0/Task5.genruntimeconfig.cache
+/Users/ayush/Desktop/WORKSHOP/week6/Task5/obj/Debug/net9.0/ref/Task5.dll
